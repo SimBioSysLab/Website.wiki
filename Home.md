@@ -2,13 +2,10 @@ Welcome to the Website wiki!
 
 Let's see if this is something we can trivially embed into the actual website.
 
-## Lab ##
-  * [[Keys]]
-  * [[Accessing the Cluster]]
-
-## Publications ##
+## Research ##
   * [[Recent Papers]]
   * [[Conference Deadlines]]
+  * [[Lab Meeting Schedule]]
 
 ## Internal ##
 
