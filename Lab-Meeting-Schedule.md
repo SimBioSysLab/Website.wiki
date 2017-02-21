@@ -8,7 +8,7 @@
 * 3/14: Pi day! Derek 
 * 3/21: Wenxuan
 * 3/28: James
-* 4/4:  
+* 4/4: Ben
 * 4/11: Arnold?
 * 4/18: Safa, Matt?
 * 4/25: Practice talks
