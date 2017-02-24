@@ -9,3 +9,4 @@
 | HotStorage | N/A | N/A | N/A | N/A | N/A| |
 | ICDCS | N/A | N/A | N/A | June 2017 | Atlanta, GA | Xin, Ymir |
 | [NIPS](https://nips.cc/Conferences/2017/Dates) | N/A | 5/19/2017 | N/A | 12/4-8/2017 | New York | |
+| [SFN](https://www.sfn.org/annual-meeting/neuroscience-2017/dates-and-deadlines) | 5/4/2017 | N/A | N/A | 11/11/2017 | Washington, DC | Avani |
