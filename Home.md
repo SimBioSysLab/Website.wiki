@@ -11,3 +11,4 @@ Let's see if this is something we can trivially embed into the actual website.
 ### Lab ###
   * [[Keys]]
   * [[Accessing the Cluster]]
+  * [[Poster Printing Guidelines]]
