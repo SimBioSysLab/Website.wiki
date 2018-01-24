@@ -10,7 +10,7 @@
 * 3/21: Lei   (ASF event at night)
 * 3/28: Atli
 * 4/4: Thorgeir?
-* 4/11: Writng seminar?
+* 4/11: Writing seminar?
 * 4/18: Dorian?
 * 4/25: 
 * Retreat ??
