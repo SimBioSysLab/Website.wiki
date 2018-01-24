@@ -1,16 +1,17 @@
-* 1/24: Hobin
-* 1/31: Reza
-* 2/7:  Ben (traitor!)
-* 2/14: Jason, including practice talks for FAST
-* 2/21: Theophilus Benson (Duke)
-* 2/28: Derek -> Ben (non-traitor)
-* 3/7: SPRING BREAK
-* 3/14: Pi day! Derek 
-* 3/21: Wenxuan
-* 3/28: James
-* 4/4:  
-* 4/11: Safa, Matt
-* 4/18: TBD!
-* 4/25: Practice talks
-* Retreat on 4/28 !
+2018:
+* 1/24: Derek
+* 1/31: Thorgeir
+* 2/7:  Pranav
+* 2/14: Hobin
+* 2/21: Reza
+* 2/28: Sergio
+* 3/7: Jason
+* 3/14: SPRING BREAK
+* 3/21: Lei   (ASF event at night)
+* 3/28: Atli
+* 4/4: Thorgeir?
+* 4/11: Writng seminar?
+* 4/18: Dorian?
+* 4/25: 
+* Retreat ??
 
