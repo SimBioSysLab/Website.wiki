@@ -1,3 +1,5 @@
 Emory has a service for poster printing at no cost for Emory students and Professors. Details on [Poster Guidelines](http://college.emory.edu/undergraduate-research/documents/nov-2016/EmoryCollegePosterGuidelines-040716.pdf).
 
 In summary, prepare your poster as a PDF file, one of the dimensions should be 42", the poster should have at least 50% of white space. When ready, send an e-mail to echelp@emory.edu with the PDF file of your poster attached. The service desk will open a service ticket, and more information on if your poster is ok, when your poster will be ready and where to collect it will be provided. Do read the Poster Guidelines; there is other useful information available.
+
+[Guide to Creating an Effective Poster](https://docs.google.com/document/d/1gkUWgYMQ37kJ-Bu4wmcEi7x30ZEnmRw99ZMSUhZcQtI/edit) 
